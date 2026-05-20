@@ -1,0 +1,5 @@
+meu_ambiente/
+**/meu_ambiente/
+*.csv
+*.xls
+*.xlsx
